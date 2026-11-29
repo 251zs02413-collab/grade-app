@@ -1,0 +1,13 @@
+{
+  "name": "grade-app",
+  "version": "1.0.0",
+  "description": "成績管理Webアプリ",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "xlsx-populate": "^1.21.0"
+  }
+}
